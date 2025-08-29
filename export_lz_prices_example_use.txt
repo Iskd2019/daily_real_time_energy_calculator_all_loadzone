@@ -1,0 +1,4 @@
+python export_lz_prices.py `
+>>   --input "C:\Users\usr_p013\Desktop\Testing Get Price File\rpt.00013061.0000000000000000.RTMLZHBSPP_2025.xlsx" `
+>>   --date "08/23/2025" `
+>>   --outdir "C:\Users\usr_p013\Desktop\Testing Get Price File\out"
